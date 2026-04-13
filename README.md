@@ -30,14 +30,6 @@ A navegação é totalmente interna, proporcionando uma experiência simples e d
 
 ---
 
-## 🗂 Estrutura do projeto
-viagens--landing-page/
-│
-├── index.html
-├── style.css
-└── README.md
----
-
 ## 🔗 Link do projeto
 
 👉 https://github.com/Lrandrade20/viagens--landing-page
